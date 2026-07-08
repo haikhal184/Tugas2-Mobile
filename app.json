@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "Tugas2Mobile",
-    "slug": "Tugas2Mobile",
+    "name": "Tugas 2 Mobile",
+    "description": "Sistem Jadwal Kuliah - Muhammad Haikhal (233510516)",
+    "slug": "tugas-2-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -9,9 +10,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.haikhal.tugas2mobile"
     },
     "android": {
+      "package": "com.haikhal.tugas2mobile",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -26,7 +29,6 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
@@ -39,10 +41,6 @@
           }
         }
       ]
-    ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    }
+    ]
   }
 }
